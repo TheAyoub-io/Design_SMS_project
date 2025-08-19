@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #0d7ff2;
+        --secondary-color: #e0f2fe;
+        --background-color: #f9f9f9;
+        --text-primary: #1f2937;
+        --text-secondary: #6b7280;
+        --accent-color: #bfdbfe;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+      .button_primary {
+        @apply bg-[var(--primary-color)] text-white rounded-md px-4 py-2 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50;
+      }
+      .button_secondary {
+        @apply bg-[var(--secondary-color)] text-[var(--primary-color)] rounded-md px-4 py-2 hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50;
+      }
+      .input {
+        @apply bg-white border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+      }
+      .typography_h1 {
+        @apply text-3xl font-bold text-[var(--text-primary)];
+      }
+      .typography_h2 {
+        @apply text-2xl font-semibold text-[var(--text-primary)];
+      }
+      .typography_body {
+        @apply text-base text-[var(--text-secondary)];
+      }
+      .link {
+        @apply text-[var(--primary-color)] hover:underline;
+      }
+      .list_item {
+        @apply py-2;
+      }
+      .list {
+        @apply list-disc pl-5;
+      }
+      .card {
+        @apply bg-white rounded-lg shadow-sm p-6;
+      }
+    </style>
+</head>
+<body>
+<div class="relative flex size-full min-h-screen flex-col bg-[var(--background-color)] group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 bg-white px-6 py-4 shadow-sm">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-3 text-[var(--text-primary)]">
+<svg class="h-6 w-6 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path></svg>
+<h1 class="text-xl font-bold">SMS Campaigns</h1>
+</div>
+<nav class="flex items-center gap-6 text-sm font-medium">
+<a class="link" href="#">Dashboard</a>
+<a class="link text-[var(--primary-color)] font-semibold" href="#">Campaigns</a>
+<a class="link" href="#">Templates</a>
+<a class="link" href="#">Contacts</a>
+<a class="link" href="#">Reports</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative w-64">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="h-5 w-5 text-gray-400" fill="currentColor" height="24px" viewBox="0 0 256 256" width="24px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="input w-full pl-10" placeholder="Search campaigns..." type="text"/>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbVMqNNggF7eZlNSCkdm6rkifbuHJFJnz5lyHir5iV7X5UV0DbVFUc31CZsqY-LFHOb4XJsadfyGlVzm--2d_Kw7v2NQ1E9wr0j0u3eG2bst7lYVWHiGL-tOCxBM0yhF5FAYPHGDPddBC-Od1Ud4VNuP28XAzzLUW5SzVrqa8qujgI-1hGVMJ_jHJtd7_oJ665TiPO5Tb1jkk70PuC1KieU0l28FYsn29jXil_eS55XDAk37tZXeAfkOQuC76nDaA5fNjt9mSl_KQ");'></div>
+</div>
+</header>
+<main class="container mx-auto px-6 py-8">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+<h2 class="typography_h1">SMS Campaigns</h2>
+<button class="button_primary flex items-center gap-2">
+<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" fill-rule="evenodd"></path>
+</svg>
+<span>New Campaign</span>
+</button>
+</div>
+<div class="card overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="border-b border-gray-200">
+<th class="px-6 py-4 text-sm font-semibold text-[var(--text-primary)]">Name</th>
+<th class="px-6 py-4 text-sm font-semibold text-[var(--text-primary)]">Status</th>
+<th class="px-6 py-4 text-sm font-semibold text-[var(--text-primary)]">Type</th>
+<th class="px-6 py-4 text-sm font-semibold text-[var(--text-primary)]">Created</th>
+<th class="px-6 py-4 text-sm font-semibold text-[var(--text-primary)] text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap"><p class="font-medium text-[var(--text-primary)]">Summer Sale</p></td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-green-100 text-green-800">
+<span class="w-2 h-2 mr-2 bg-green-500 rounded-full"></span>
+                      Active
+                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">Promotional</p></td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">July 15, 2024</p></td>
+<td class="px-6 py-4 whitespace-nowrap text-right space-x-2">
+<button class="button_secondary py-1 px-3 text-sm">View</button>
+<button class="button_secondary py-1 px-3 text-sm">Edit</button>
+<button class="text-red-500 hover:text-red-700 py-1 px-3 text-sm font-medium">Delete</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap"><p class="font-medium text-[var(--text-primary)]">Back to School</p></td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-yellow-100 text-yellow-800">
+<span class="w-2 h-2 mr-2 bg-yellow-500 rounded-full"></span>
+                      Draft
+                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">Promotional</p></td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">August 1, 2024</p></td>
+<td class="px-6 py-4 whitespace-nowrap text-right space-x-2">
+<button class="button_secondary py-1 px-3 text-sm">View</button>
+<button class="button_secondary py-1 px-3 text-sm">Edit</button>
+<button class="text-red-500 hover:text-red-700 py-1 px-3 text-sm font-medium">Delete</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap"><p class="font-medium text-[var(--text-primary)]">Holiday Greetings</p></td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-blue-100 text-blue-800">
+<span class="w-2 h-2 mr-2 bg-blue-500 rounded-full"></span>
+                      Scheduled
+                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">Informational</p></td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">December 10, 2024</p></td>
+<td class="px-6 py-4 whitespace-nowrap text-right space-x-2">
+<button class="button_secondary py-1 px-3 text-sm">View</button>
+<button class="button_secondary py-1 px-3 text-sm">Edit</button>
+<button class="text-red-500 hover:text-red-700 py-1 px-3 text-sm font-medium">Delete</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap"><p class="font-medium text-[var(--text-primary)]">New Year Promotion</p></td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-gray-100 text-gray-800">
+<span class="w-2 h-2 mr-2 bg-gray-500 rounded-full"></span>
+                      Completed
+                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">Promotional</p></td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">January 1, 2025</p></td>
+<td class="px-6 py-4 whitespace-nowrap text-right space-x-2">
+<button class="button_secondary py-1 px-3 text-sm">View</button>
+<button class="button_secondary py-1 px-3 text-sm">Edit</button>
+<button class="text-red-500 hover:text-red-700 py-1 px-3 text-sm font-medium">Delete</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap"><p class="font-medium text-[var(--text-primary)]">Customer Survey</p></td>
+<td class="px-6 py-4 whitespace-nowrap">
+<span class="inline-flex items-center px-3 py-1 text-sm font-medium rounded-full bg-orange-100 text-orange-800">
+<span class="w-2 h-2 mr-2 bg-orange-500 rounded-full"></span>
+                      Paused
+                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">Informational</p></td>
+<td class="px-6 py-4 whitespace-nowrap"><p class="typography_body">February 15, 2025</p></td>
+<td class="px-6 py-4 whitespace-nowrap text-right space-x-2">
+<button class="button_secondary py-1 px-3 text-sm">View</button>
+<button class="button_secondary py-1 px-3 text-sm">Edit</button>
+<button class="text-red-500 hover:text-red-700 py-1 px-3 text-sm font-medium">Delete</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+</div>
+
+</body>
+</html>

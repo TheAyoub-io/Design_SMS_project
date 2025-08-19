@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #0d7ff2;
+        --secondary-color: #e0f2fe;
+        --background-color: #f9f9f9;
+        --text-primary: #1f2937;
+        --text-secondary: #6b7280;
+        --accent-color: #bfdbfe;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-primary);
+      }
+      .button_primary {
+        @apply bg-[var(--primary-color)] text-white rounded-lg px-6 py-3 font-semibold hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors duration-300;
+      }
+      .button_secondary {
+        @apply bg-[var(--secondary-color)] text-[var(--primary-color)] rounded-lg px-6 py-3 font-semibold hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50 transition-colors duration-300;
+      }
+      .input {
+        @apply w-full border border-gray-300 rounded-lg px-4 py-3 text-base text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent transition-shadow duration-300;
+      }
+      .typography_h1 {
+        @apply text-3xl font-bold text-[var(--text-primary)];
+      }
+      .typography_h2 {
+        @apply text-2xl font-semibold text-[var(--text-primary)];
+      }
+      .typography_body {
+        @apply text-base text-[var(--text-secondary)];
+      }
+      .card {
+        @apply bg-white rounded-xl shadow-sm;
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-color)]">
+<div class="flex min-h-screen flex-col">
+<header class="bg-white shadow-sm">
+<div class="container mx-auto flex items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-xl font-bold text-[var(--text-primary)]">SMS Campaign Manager</h1>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Campaigns</a>
+<a class="text-sm font-medium text-[var(--primary-color)]" href="#">Contacts</a>
+<a class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Templates</a>
+<a class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors" href="#">Reports</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMkFukeu_P3UZ7GH_olPjlA7Dfn_gui2y0q13kSnBmsuzTjVlD_2Vs4FtUZuAxyYVsaiiUDK24ZG2TYpVQKhvI7Odv5h9FpYLRtosDwqCqNQVHnyASyAKqkEfaoD1VlmbJgfUcth1Wdh2QAyOO3pDBUVcTijth8EZdeYvX1S8PKz_x5L5wul6f0BKLDgctf8d9bhdcvtGzSXt4CKQKUbg1TSox0KTCtxG9SgDQOEG3ygid0ZhJHtajOoR4SXvBaissdb9N9VtW7R0");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto max-w-2xl px-4 py-12">
+<div class="space-y-8">
+<div class="text-center">
+<h1 class="typography_h1">Create a New Contact List</h1>
+<p class="typography_body mt-2">Organize your contacts into lists for targeted campaigns.</p>
+</div>
+<div class="card p-8">
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-[var(--text-primary)]" for="list-name">List Name</label>
+<div class="mt-1">
+<input class="input" id="list-name" name="list-name" placeholder="e.g., VIP Customers, Newsletter Subscribers" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-[var(--text-primary)]" for="description">Description</label>
+<div class="mt-1">
+<textarea class="input" id="description" name="description" placeholder="A brief description of this contact list." rows="3"></textarea>
+</div>
+</div>
+<fieldset>
+<legend class="text-sm font-medium text-[var(--text-primary)]">Add Contacts</legend>
+<div class="mt-4 space-y-4">
+<div class="flex items-center">
+<input checked="" class="h-4 w-4 border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" id="add-manually" name="add-contacts-method" type="radio"/>
+<label class="ml-3 block text-sm text-[var(--text-secondary)]" for="add-manually"> Add contacts manually </label>
+</div>
+<div class="flex items-center">
+<input class="h-4 w-4 border-gray-300 text-[var(--primary-color)] focus:ring-[var(--primary-color)]" id="import-file" name="add-contacts-method" type="radio"/>
+<label class="ml-3 block text-sm text-[var(--text-secondary)]" for="import-file"> Import contacts from a file (CSV, TXT) </label>
+</div>
+</div>
+</fieldset>
+<div class="border-t border-gray-200 pt-6 flex justify-end gap-4">
+<button class="button_secondary" type="button">Cancel</button>
+<button class="button_primary" type="submit">Create List</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
